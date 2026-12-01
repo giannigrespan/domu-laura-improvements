@@ -6,6 +6,7 @@ import { Features } from './components/Features';
 import { Gallery } from './components/Gallery';
 import { Excursions } from './components/Excursions';
 import { Partners } from './components/Partners';
+import { Pricing } from './components/Pricing';
 import { CalendarSection } from './components/CalendarSection';
 import { Concierge } from './components/Concierge';
 import { ContactSection } from './components/ContactSection';
@@ -46,6 +47,7 @@ const App: React.FC = () => {
         <Gallery />
         <Excursions />
         <Partners />
+        <Pricing />
         <CalendarSection />
         <Concierge />
         <ContactSection />
