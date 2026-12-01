@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 
 const CALENDAR_ID = 'b005e02f2c2869dc1cdf9e722bb879199729293ac048ba1dd033d4e57a6fdfb6@group.calendar.google.com';
-const API_KEY = process.env.GOOGLE_API_KEY || '';
+const API_KEY = import.meta.env.VITE_GOOGLE_API_KEY || '';
 
 interface Day { date: Date; occupied: boolean; currentMonth: boolean; }
 
