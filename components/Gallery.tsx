@@ -14,7 +14,7 @@ const GALLERY_IMAGES: GalleryImage[] = [
   // Esterni
   { url: '/esterno-cortile.webp',                      alt: 'Ingresso esterno',              category: 'Esterni' },
   { url: '/esterno-ingresso.webp',                     alt: 'Ingresso',                      category: 'Esterni' },
-  { url: '/buone/vista da fuori.jpg',                  alt: 'Vista esterna',                 category: 'Esterni' },
+  { url: '/buone/vista da fuori.webp',                  alt: 'Vista esterna',                 category: 'Esterni' },
   { url: '/buone/terrazzo 1 con tavola piena.webp',    alt: 'Terrazzo coperto con tavolo',   category: 'Esterni' },
   // Cucina e Soggiorno
   { url: '/buone/cucina da divano.webp',               alt: 'Cucina e soggiorno open space', category: 'Cucina e Soggiorno' },
