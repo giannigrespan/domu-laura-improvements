@@ -48,7 +48,6 @@ export const Pricing: React.FC = () => {
             <h3 className="font-serif text-lg text-sardinia-dark mb-4 flex items-center gap-2">👥 Più siamo, meglio è!</h3>
             <div className="space-y-3 text-sm">
               <div>Fino a 4 ospiti: <span className="text-sardinia-terra font-medium">+€50</span></div>
-              <div>Fino a 6 ospiti: <span className="text-sardinia-terra font-medium">+€100</span></div>
             </div>
           </div>
         </div>
